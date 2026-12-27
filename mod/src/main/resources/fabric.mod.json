@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "flow",
+  "version": "${version}",
+  "name": "Flow Client",
+  "description": "The in-game half of Flow Client: phone, HUD and Flow menu.",
+  "authors": ["Flowza"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.flowza.flow.FlowClient"] },
+  "mixins": ["flow.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

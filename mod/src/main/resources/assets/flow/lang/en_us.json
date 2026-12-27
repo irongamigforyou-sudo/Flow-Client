@@ -1,0 +1,21 @@
+{
+  "key.category.flow.flow": "Flow Client",
+  "key.flow.phone": "Open phone",
+  "key.flow.menu": "Flow menu",
+  "key.flow.shop": "Cosmetics and shop",
+  "key.flow.zoom": "Zoom (hold)",
+  "key.flow.freelook": "Freelook (hold)",
+  "key.flow.fullbright": "Fullbright on or off",
+  "key.flow.waypoint": "Add a waypoint here",
+  "key.flow.map": "Minimap on or off",
+  "key.flow.emote": "Emotes and dances",
+  "key.flow.point": "Point at a spot for friends (sneak for danger)",
+  "key.flow.recorder": "Open Flow Recorder",
+  "key.flow.clip": "Save the last moments (instant replay)",
+  "key.flow.record": "Start or stop recording",
+  "key.flow.mark": "Mark a moment while recording",
+  "key.flow.pause": "Pause recording",
+  "key.flow.answer": "Answer call",
+  "key.flow.mute": "Mute mic (in a call)",
+  "key.flow.flip": "Flip camera (in a call)"
+}

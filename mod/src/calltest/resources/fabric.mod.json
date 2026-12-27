@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "flow_calltest",
+  "version": "1",
+  "name": "Flow call test driver",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.flowza.calltest.CallTest"] },
+  "depends": { "flow": "*" }
+}

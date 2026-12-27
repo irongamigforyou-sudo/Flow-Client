@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.flowza.flow.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["AvatarRendererMixin", "BiomeManagerAccessor", "CameraMixin", "GameRendererMixin", "HumanoidModelMixin", "KeyMappingMixin", "LightmapMixin", "MouseHandlerMixin", "PauseScreenMixin", "SpriteContentsAccessor", "TitleScreenMixin", "ToastManagerAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,60 @@
+plugins {
+	id 'net.fabricmc.fabric-loom'
+}
+base { archivesName = 'flow-client-mod' }
+repositories {
+	mavenCentral()
+	exclusiveContent {
+		forRepository { maven { name = 'Modrinth'; url = 'https://api.modrinth.com/maven' } }
+		filter { includeGroup 'maven.modrinth' }
+	}
+}
+sourceSets {
+	main { java { srcDir rootProject.file('shared/src/main/java') } }
+	calltest {
+		compileClasspath += main.compileClasspath + main.output
+		runtimeClasspath += main.runtimeClasspath + main.output
+	}
+}
+loom {
+	mods {
+		"flow" { sourceSet sourceSets.main }
+		"flow_calltest" { sourceSet sourceSets.calltest }
+	}
+	runs {
+		scenes {
+			client()
+			source sourceSets.calltest
+			runDir 'run/art'
+			programArgs '--username', 'FlowScenes', '--width', '1920', '--height', '1080'
+			vmArgs '-Dflow.testRole=scenes', '-Xmx6g'
+		}
+		callTestA {
+			client()
+			source sourceSets.calltest
+			runDir 'run/a'
+			programArgs '--username', 'FlowTestA', '--width', '1280', '--height', '720'
+			vmArgs '-Dflow.relay=ws://127.0.0.1:8799', '-Dflow.testRole=a', '-Dflow.home=home', "-Dflow.test=${findProperty('flowTest') ?: 'call'}"
+		}
+		callTestB {
+			client()
+			source sourceSets.calltest
+			runDir 'run/b'
+			programArgs '--username', 'FlowTestB', '--width', '1280', '--height', '720'
+			vmArgs '-Dflow.relay=ws://127.0.0.1:8799', '-Dflow.testRole=b', '-Dflow.home=home'
+		}
+	}
+}
+dependencies {
+	minecraft "com.mojang:minecraft:${minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+	// Pure Java Opus codec, used for phone calls.
+	implementation 'io.github.jaredmdobson:concentus:1.0.2'
+	include 'io.github.jaredmdobson:concentus:1.0.2'
+}
+processResources {
+	def v = project.version
+	inputs.property 'version', v
+	filesMatching('fabric.mod.json') { expand 'version': v }
+}

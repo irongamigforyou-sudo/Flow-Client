@@ -1,0 +1,37 @@
+plugins {
+	id 'application'
+}
+evaluationDependsOn(':mod')
+repositories { mavenCentral() }
+def fx = '26'
+configurations { flowMod }
+dependencies {
+	implementation 'com.google.code.gson:gson:2.13.2'
+	// Lets the launcher run the Flow server on this PC.
+	implementation project(':relay')
+	implementation 'org.java-websocket:Java-WebSocket:1.6.0'
+	implementation 'net.java.dev.jna:jna-platform:5.18.1'
+	// Most Modrinth icons are WebP, which Java can't read by itself.
+	implementation 'com.twelvemonkeys.imageio:imageio-webp:3.15.3'
+	['base', 'graphics', 'controls'].each {
+		// The plain jars are empty; the classes and native code are in the Windows ones.
+		implementation("org.openjfx:javafx-$it:$fx:win") { transitive = false }
+	}
+	testImplementation 'org.junit.jupiter:junit-jupiter:5.13.4'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+sourceSets { main { java { srcDir rootProject.file('shared/src/main/java') } } }
+processResources {
+	// The in-game mod travels inside the launcher.
+	from(project(':mod').tasks.named('jar')) { rename { 'flow-client.jar' } }
+}
+application {
+	mainClass = 'dev.flowza.launcher.Main'
+	applicationDefaultJvmArgs = ['--enable-native-access=ALL-UNNAMED', '-Xmx256m', '-XX:+UseSerialGC']
+}
+test {
+	useJUnitPlatform()
+	testLogging { events 'passed', 'failed', 'skipped'; exceptionFormat = 'full'; showStandardStreams = true }
+	systemProperty 'flow.port', '8798'
+	systemProperty 'flow.home', layout.buildDirectory.dir('test-home').get().asFile.path
+}

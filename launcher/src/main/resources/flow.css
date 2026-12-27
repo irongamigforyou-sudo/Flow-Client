@@ -1,0 +1,130 @@
+.root { -fx-font-family: "Instrument Sans Medium"; -fx-background-color: -deep; -fx-accent: -accent; -fx-focus-color: -accent; -fx-faint-focus-color: transparent; -face: -keycap; }
+.label { -fx-text-fill: -ink; }
+.muted { -fx-text-fill: -muted; }
+.strong { -fx-font-family: "Instrument Sans SemiBold"; }
+.title { -fx-font-family: "Instrument Sans"; -fx-font-weight: bold; -fx-font-size: 1.55em; }
+.heading { -fx-font-family: "Instrument Sans"; -fx-font-weight: bold; -fx-font-size: 1.14em; }
+.price { -fx-font-family: "Instrument Sans SemiBold"; -fx-graphic-text-gap: 6; }
+.code { -fx-font-family: "Instrument Sans"; -fx-font-weight: bold; -fx-font-size: 2.8em; }
+
+/* Surfaces are flat, with one thin line around them. */
+.panel, .block { -fx-background-color: -panel; -fx-border-color: -line; -fx-padding: 18; }
+.dialog { -fx-padding: 24; }
+.dim { -fx-background-color: rgba(5, 7, 10, 0.7); }
+
+.key { -fx-background-color: -face; -fx-padding: 7 14 7 14; -fx-font-family: "Instrument Sans SemiBold"; -fx-text-fill: -ink; -fx-cursor: hand; -fx-border-color: transparent; -fx-border-width: 1; }
+.key:hover { -fx-background-color: derive(-face, 10%); }
+.key:pressed { -fx-background-color: -face; }
+.key:focus-visible { -fx-border-color: -ink; }
+.key:disabled { -fx-opacity: 0.55; }
+
+.side { -fx-background-color: -panel; -fx-border-color: transparent -line transparent transparent; -fx-padding: 18 14 0 14; }
+.side-title { -fx-font-family: "Instrument Sans SemiBold"; -fx-font-size: 0.93em; -fx-text-fill: -muted; }
+.side-foot { -fx-border-color: -line transparent transparent transparent; -fx-padding: 9 14 9 14; }
+.nav, .profile { -face: transparent; -fx-text-fill: -muted; -fx-alignment: center-left; -fx-graphic-text-gap: 12; -fx-padding: 7 11 7 11; }
+.profile { -fx-padding: 5 8 5 8; -fx-graphic-text-gap: 10; }
+.nav:hover, .profile:hover, .nav:pressed, .profile:pressed { -fx-background-color: -raised; -fx-text-fill: -ink; }
+.nav.on, .profile.on { -face: -keycap; -fx-text-fill: -ink; }
+.nav.on:hover, .profile.on:hover { -fx-background-color: -keycap; }
+.nav.on .glyph { -fx-stroke: -accent; }
+.me { -face: transparent; -fx-alignment: center-left; -fx-padding: 6 8 6 8; }
+.coins { -fx-font-size: 0.93em; -fx-text-fill: -muted; -fx-graphic-text-gap: 5; }
+
+.act { -face: -accent; -fx-text-fill: -on-accent; }
+.quiet, .tool { -face: -keycap; }
+.tool { -fx-padding: 4 11 4 11; }
+.tint { -face: -tint; -fx-text-fill: -tint-ink; }
+.tint:hover, .tint:pressed { -fx-background-color: -accent; -fx-text-fill: -on-accent; }
+.danger { -face: #cf3f4b; -fx-text-fill: white; }
+.small { -fx-padding: 5 12 5 12; }
+.link, .chip { -face: transparent; -fx-text-fill: -muted; -fx-padding: 5 10 5 10; }
+.link { -fx-padding: 0; -fx-border-width: 0; }
+.link:hover, .link:pressed { -fx-background-color: transparent; -fx-text-fill: -ink; }
+.chip-on, .filter:selected { -face: -keycap; -fx-text-fill: -ink; }
+.chip-on, .filter { -fx-padding: 5 12 5 12; }
+.filter { -face: transparent; -fx-text-fill: -muted; }
+.chip:hover, .filter:hover { -fx-background-color: -raised; -fx-text-fill: -ink; }
+.filter:selected:hover { -fx-background-color: -keycap; }
+.segment { -fx-background-color: -panel; -fx-border-color: -line; -fx-padding: 3; }
+.part { -face: transparent; -fx-text-fill: -muted; -fx-padding: 5 14 5 14; }
+.part:hover { -fx-background-color: transparent; -fx-text-fill: -ink; }
+.part:selected, .part:selected:hover { -fx-background-color: -keycap; -fx-text-fill: -ink; }
+.bare { -face: transparent; -fx-padding: 5; }
+.bare:hover { -fx-background-color: -keycap; }
+.bare:hover .glyph { -fx-stroke: -ink; }
+.glyph { -fx-fill: transparent; -fx-stroke: -muted; -fx-stroke-width: 1.6; -fx-stroke-line-cap: round; -fx-stroke-line-join: round; }
+.glyph-solid { -fx-fill: -on-accent; -fx-stroke: -on-accent; -fx-stroke-width: 1.6; -fx-stroke-line-join: round; }
+
+.logo { -fx-fill: -ink; }
+.logo-wave { -fx-fill: -accent; }
+
+.hero-shade { -fx-background-color: linear-gradient(to top, rgba(8, 11, 16, 0.86), rgba(8, 11, 16, 0) 62%); }
+.hero-low { -fx-padding: 24; }
+.hero-name { -fx-font-family: "Instrument Sans"; -fx-font-weight: bold; -fx-font-size: 34px; -fx-text-fill: white; }
+.hero-under { -fx-text-fill: #d3d9e3; }
+.hero-bar { -fx-background-color: -accent; }
+.play { -face: -accent; -fx-text-fill: -on-accent; -fx-font-size: 1.14em; -fx-padding: 11 26 11 22; -fx-graphic-text-gap: 9; }
+
+.shelf { -face: transparent; -fx-padding: 8 4 8 4; }
+.shelf:hover, .shelf:pressed { -fx-background-color: -raised; }
+.good, .tile, .theme { -face: -panel; -fx-border-color: -line; }
+.good:hover, .tile:hover, .theme:hover { -fx-background-color: -raised; }
+.good { -fx-padding: 10 6 12 6; }
+.theme { -fx-content-display: top; -fx-graphic-text-gap: 10; -fx-padding: 12 8 10 8; }
+.tile { -fx-alignment: center-left; -fx-padding: 14 16 14 16; }
+.thumb, .thumb-on { -face: transparent; -fx-padding: 3; -fx-border-width: 2; }
+.good-on, .theme-on, .thumb-on { -fx-border-color: -accent; }
+.card { -fx-background-color: -panel; -fx-border-color: -line; -fx-padding: 14 16 14 14; }
+
+.table { -fx-background-color: -panel; -fx-border-color: -line; }
+.table-head { -fx-padding: 0 28 0 14; -fx-border-color: transparent transparent -line transparent; }
+.row { -fx-padding: 9 14 9 14; -fx-border-color: transparent transparent -line transparent; }
+.row:hover { -fx-background-color: -raised; }
+.name { -face: transparent; -fx-padding: 0; -fx-border-width: 0; -fx-font-family: "Instrument Sans"; -fx-font-weight: bold; -fx-font-size: 1.1em; }
+.name:hover, .name:pressed { -fx-background-color: transparent; -fx-underline: true; }
+.about { -fx-text-fill: -muted; }
+.tag { -fx-background-color: -keycap; -fx-background-radius: 6; -fx-padding: 2 8 2 8; -fx-text-fill: -muted; -fx-font-size: 0.88em; }
+.count { -fx-text-fill: -muted; -fx-graphic-text-gap: 5; }
+.have { -face: transparent; -fx-text-fill: -muted; -fx-padding: 7 0 7 0; }
+.have:disabled { -fx-opacity: 1; }
+.new { -fx-text-fill: -tint-ink; }
+.category { -face: transparent; -fx-text-fill: -muted; -fx-alignment: center-left; -fx-padding: 4 10 4 10; }
+.category:hover { -fx-background-color: -raised; -fx-text-fill: -ink; }
+.category:selected { -face: -tint; -fx-text-fill: -tint-ink; }
+
+.text-field, .combo-box { -fx-background-color: -panel; -fx-text-fill: -ink; -fx-prompt-text-fill: -muted; -fx-padding: 7 13 7 13; -fx-highlight-fill: -accent; -fx-highlight-text-fill: -on-accent; -fx-border-color: -line; -fx-border-width: 1; }
+.block .text-field, .block .combo-box { -fx-background-color: -deep; }
+.combo-box { -fx-padding: 2 4 2 5; -fx-cursor: hand; }
+.combo-box .list-cell { -fx-text-fill: -ink; -fx-background-color: transparent; }
+.combo-box .arrow { -fx-background-color: -muted; }
+.combo-box .arrow-button { -fx-background-color: transparent; }
+.combo-box-popup .list-view, .context-menu { -fx-background-color: -raised; -fx-background-radius: 10; -fx-padding: 5; -fx-border-color: -line; -fx-border-radius: 10; }
+.combo-box-popup .list-cell { -fx-text-fill: -ink; -fx-background-color: transparent; -fx-padding: 7 11 7 11; -fx-background-radius: 6; }
+.combo-box-popup .list-cell:hover, .menu-item:focused { -fx-background-color: -keycap; }
+.menu-item { -fx-padding: 8 12 8 12; -fx-background-radius: 6; -fx-background-color: transparent; }
+.text-field:focused, .combo-box:focused { -fx-border-color: -accent; }
+
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; -fx-background: transparent; -fx-padding: 0; }
+.scroll-bar { -fx-background-color: transparent; -fx-pref-width: 12; }
+.scroll-bar .thumb { -fx-background-color: -keycap; -fx-background-insets: 2 3 2 3; -fx-background-radius: 6; }
+.scroll-bar .thumb:hover, .scroll-bar .thumb:pressed { -fx-background-color: -muted; }
+.scroll-bar .track, .scroll-bar .increment-button, .scroll-bar .decrement-button { -fx-background-color: transparent; -fx-padding: 0; }
+.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow { -fx-padding: 0; -fx-shape: ""; }
+
+.check-box { -fx-text-fill: -ink; -fx-cursor: hand; -fx-label-padding: 0 0 0 10; }
+.check-box .box { -fx-background-color: -deep; -fx-background-radius: 5; -fx-border-radius: 5; -fx-padding: 1 2 1 2; -fx-border-color: -muted; }
+.check-box:hover .box { -fx-border-color: -ink; }
+.check-box:selected .box { -fx-background-color: -accent; -fx-border-color: -accent; }
+.check-box:selected .mark { -fx-background-color: -on-accent; }
+.check-box:focus-visible .box { -fx-border-color: -ink; }
+.switch { -fx-background-color: -keycap; -fx-background-radius: 11; -fx-padding: 3; -fx-min-width: 38; -fx-pref-width: 38; -fx-max-width: 38; -fx-alignment: center-left; -fx-cursor: hand; }
+.switch:selected { -fx-background-color: -accent; }
+.switch:focus-visible { -fx-background-color: -ink, -keycap; -fx-background-insets: -2, 0; }
+.knob { -fx-fill: white; }
+
+.slider .track { -fx-background-color: -keycap; -fx-background-radius: 3; -fx-pref-height: 5; }
+.slider .thumb { -fx-background-color: -accent; -fx-background-insets: 0; -fx-background-radius: 9; -fx-padding: 8; -fx-cursor: hand; }
+.slider:focus-visible .thumb { -fx-background-color: -ink, -accent; -fx-background-insets: 0, 2; }
+
+.toast { -fx-background-color: -raised; -fx-background-radius: 10; -fx-border-color: -line; -fx-border-radius: 10; -fx-padding: 11 16 11 16; -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 16, 0, 0, 4); }
+.color-picker { -fx-background-color: -keycap; -fx-padding: 4 7 4 7; -fx-color-label-visible: false; }

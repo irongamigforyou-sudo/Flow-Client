@@ -1,0 +1,45 @@
+# Builds and test runs
+.gradle/
+build/
+run/
+dist/
+out/
+bin/
+*.class
+*.log
+*.err
+hs_err_pid*
+
+# Secrets and sign-ins. None belong in the project; this stops one from slipping in.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*secret*
+*credential*
+*token*
+account.dat
+accounts.json
+launcher_accounts*.json
+settings.local.json
+local.properties
+
+# Flow's own data, if it ever ends up in here
+.flowclient/
+wardrobe.json
+
+# Drafts and pictures for talking about the design
+/pictures/
+/*.png
+
+# Editors and Windows
+.idea/
+.vscode/
+.claude/
+*.iml
+Thumbs.db
+desktop.ini
