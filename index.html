@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Flow Client</title>
+<meta name="viewport" content="width=device-width">
+<meta name="description" content="A free Minecraft client for Windows. Your mods, servers and profiles in one app, with a phone, waypoints and a recorder inside the game.">
+<meta property="og:title" content="Flow Client">
+<meta property="og:description" content="A free Minecraft client for Windows. Your mods, servers and profiles in one app.">
+<meta property="og:image" content="https://irongamigforyou-sudo.github.io/Flow-Client/img/home.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2f7bff">
+<link rel="icon" href="img/flow.png">
+<style>
+@font-face{font-family:Instrument;src:url(instrument-sans-500.ttf);font-weight:500;font-display:swap}
+@font-face{font-family:Instrument;src:url(instrument-sans-700.ttf);font-weight:700;font-display:swap}
+:root{color-scheme:dark;--bg:#15171b;--panel:#1d2025;--line:#2b2f36;--ink:#f2f4f7;--soft:#aab1bd;--blue:#2f7bff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 Instrument,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h1,h2,.top p{text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,64px);line-height:1.05;letter-spacing:-.025em}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.12;letter-spacing:-.02em}
+h3{font-size:20px;line-height:1.3}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wide{max-width:1200px;margin:auto;padding-inline:max(5vw,20px)}
+.soft{color:var(--soft)}
+.shot{border-radius:14px;border:1px solid var(--line);width:100%}
+.btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;font-size:18px;text-decoration:none;padding:15px 28px;border-radius:12px}
+.btn:hover{background:#1c69ee}
+.hero{background:var(--bg) url(img/river.jpg) center top/cover no-repeat;color:#12161d}
+.hero .sky{background:linear-gradient(#e9e6f0e6 72%,#e9e6f000)}
+nav{display:flex;align-items:center;gap:28px;padding-block:18px}
+nav a{text-decoration:none;font-weight:700;padding-block:8px}
+nav a:hover{text-decoration:underline}
+nav .name{display:flex;align-items:center;gap:12px;font-size:20px;margin-right:auto}
+nav .name:hover{text-decoration:none}
+.top{text-align:center;padding-block:clamp(36px,6vw,76px) clamp(36px,5vw,60px)}
+.top p{max-width:600px;margin:20px auto 32px;font-size:20px;line-height:1.5}
+.top .fine{font-size:15px;margin:16px auto 0}
+.window{padding-block:clamp(36px,5vw,64px)}
+.window img{box-shadow:0 24px 60px #0008}
+section{padding-block:clamp(56px,8vw,104px)}
+.pair{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(28px,5vw,72px);align-items:center}
+.pair+.pair{margin-top:clamp(56px,8vw,104px)}
+.pair p{margin-top:16px}
+.flip{grid-template-columns:minmax(0,8fr) minmax(0,5fr)}
+.flip .text{order:2}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:40px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--line)}
+.card div{padding:24px 26px 28px}
+.card p{margin-top:8px;color:var(--soft)}
+.install{background:var(--blue);color:#fff}
+.steps{list-style:none;margin:40px 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;counter-reset:s}
+.steps li{counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:#fff;color:#1355c4;font-weight:700;font-size:22px;margin-bottom:18px}
+.steps p{margin-top:8px}
+.install .btn{background:#fff;color:#1355c4}
+.install .btn:hover{background:#e6efff}
+details{border-bottom:1px solid var(--line);padding-block:20px}
+summary{font-weight:700;font-size:19px;cursor:pointer}
+details p{margin-top:12px;color:var(--soft);max-width:70ch}
+footer{border-top:1px solid var(--line);padding-block:36px;color:var(--soft);font-size:15px}
+.here{display:none}
+.notpc .here{display:block}
+@media(max-width:800px){.pair,.flip,.cards,.steps{grid-template-columns:minmax(0,1fr)}.flip .text{order:0}nav{gap:20px}.top p{font-size:18px}}
+@media(max-width:440px){nav .hide{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="sky">
+    <nav class="wide">
+      <a class="name" href="#"><img src="img/flow.png" width="38" height="38" alt="">Flow Client</a>
+      <a class="hide" href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="https://github.com/irongamigforyou-sudo/Flow-Client">GitHub</a>
+    </nav>
+    <div class="wide top">
+      <h1>A Minecraft client that's simple to use</h1>
+      <p>Your mods, servers and profiles in one app, with a phone, waypoints and a recorder inside the game.</p>
+      <a class="btn" href="https://github.com/irongamigforyou-sudo/Flow-Client/releases/latest/download/Flow-Client-Setup.exe">Download for Windows</a>
+      <p class="fine">Free, 46 MB. For Windows 10 or 11 and Minecraft 26.3. You need your own Minecraft: Java Edition account.</p>
+      <p class="fine here"><b>Flow runs on a Windows PC. Open this page there to install it.</b></p>
+    </div>
+  </div>
+  <div class="wide window"><img class="shot" src="img/home.png" width="1440" height="880" alt="Flow's home page, with one-click tiles for the last servers and a card for every profile"></div>
+</header>
+<main>
+<section id="features" class="wide">
+  <div class="pair">
+    <div class="text"><h2>Mods without the folders</h2><p class="soft">Browse Modrinth inside Flow and install with one click. Turn mods on and off, check them all for updates, or drop in your own files.</p><p class="soft">Already use another client? Flow copies your mods, packs and settings over and leaves the old one as it was.</p></div>
+    <img class="shot" src="img/mods.png" width="1440" height="880" loading="lazy" alt="A profile's list of mods with an on and off switch for each">
+  </div>
+  <div class="pair flip">
+    <div class="text"><h2>A phone in your game</h2><p class="soft">Watch videos, take photos, play Snake or change your settings. You can keep walking while it's out.</p></div>
+    <img class="shot" src="img/phone.png" width="1280" height="720" loading="lazy" alt="The Flow phone open in a Minecraft world, showing its apps">
+  </div>
+  <div class="pair">
+    <div class="text"><h2>Dress up your player</h2><p class="soft">Capes, wings, hats, suits and pets. Try anything on before you get it. You start with 500 coins and earn more by playing.</p></div>
+    <img class="shot" src="img/store.png" width="1440" height="880" loading="lazy" alt="The cosmetics store with a preview of your player">
+  </div>
+</section>
+<section class="wide" style="padding-top:0">
+  <h2>Also in the game</h2>
+  <div class="cards">
+    <div class="card"><img src="img/record.png" loading="lazy" alt="The recorder page"><div><h3>Recorder</h3><p>Record with one key, then watch and trim your clips without leaving the game.</p></div></div>
+    <div class="card"><img src="img/waypoints.png" loading="lazy" alt="The waypoints page"><div><h3>Waypoints</h3><p>Mark your base, and find the way back to where you died.</p></div></div>
+    <div class="card"><img src="img/boost.png" loading="lazy" alt="The boost page"><div><h3>Boost</h3><p>Pick the FPS you want and Flow looks for the settings that get you there.</p></div></div>
+    <div class="card"><img src="img/emotes.png" loading="lazy" alt="The emote wheel around a dancing player"><div><h3>Emotes</h3><p>A wheel that shows you every move before you pick it.</p></div></div>
+  </div>
+</section>
+<section class="install" id="install">
+  <div class="wide">
+    <h2>Install Flow</h2>
+    <ol class="steps">
+      <li><h3>Download and open it</h3><p>Run Flow-Client-Setup.exe. It installs by itself, then Flow opens.</p></li>
+      <li><h3>If Windows asks</h3><p>Windows may say it protected your PC, because Flow is new and not signed yet. If you trust it, press More info, then Run anyway.</p></li>
+      <li><h3>Add your account and play</h3><p>Flow shows you three steps on its first page. The first start takes longer, because it downloads Minecraft.</p></li>
+    </ol>
+    <a class="btn" href="https://github.com/irongamigforyou-sudo/Flow-Client/releases/latest/download/Flow-Client-Setup.exe">Download for Windows</a>
+  </div>
+</section>
+<section class="wide">
+  <h2 style="margin-bottom:20px">Questions</h2>
+  <details open><summary>Can I call and message my friends?</summary><p>Not yet. Calls, messages, parties and seeing each other's cosmetics are built, but they need Flow's own server, which isn't online yet.</p></details>
+  <details><summary>Does Flow see my password?</summary><p>No. You sign in on Microsoft's own page, or play with the account in your Modrinth App. Flow checks that you own Minecraft and doesn't get around that.</p></details>
+  <details><summary>How do I update it?</summary><p>Download the newest Setup file here and run it. Your profiles and settings stay.</p></details>
+  <details><summary>How do I remove it?</summary><p>Uninstall Flow Client in Windows Settings, under Apps. Your profiles stay in the .flowclient folder in your user folder until you delete it.</p></details>
+</section>
+</main>
+<footer><div class="wide">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</div></footer>
+<script>if(!/Windows/.test(navigator.userAgent))document.documentElement.classList.add('notpc')</script>
+</body>
+</html>
