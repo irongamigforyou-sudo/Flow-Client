@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Help - Flow Client</title>
+<meta name="viewport" content="width=device-width">
+<meta name="description" content="Answers about installing Flow Client, accounts, servers, FPS and calls.">
+<meta property="og:title" content="Help - Flow Client">
+<meta property="og:description" content="Answers about installing Flow Client, accounts, servers, FPS and calls.">
+<meta property="og:image" content="https://irongamigforyou-sudo.github.io/Flow-Client/img/home.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2f7bff">
+<link rel="icon" href="img/flow.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="light"><nav class="wide" aria-label="Pages">
+      <a class="name" href="./"><img src="img/flow.png" width="38" height="38" alt="">Flow Client</a>
+      <a href="features.html">Features</a>
+      <a href="store.html">Store</a>
+      <a href="news.html">What's new</a>
+      <a href="help.html" aria-current=page>Help</a>
+      <a class="get" href="https://github.com/irongamigforyou-sudo/Flow-Client/releases/latest/download/Flow-Client-Setup.exe">Download</a>
+      <details><summary>Menu</summary><div><a href="features.html">Features</a><a href="store.html">Store</a><a href="news.html">What's new</a><a href="help.html">Help</a></div></details>
+    </nav></header>
+<main class="wide page">
+<h1>Help</h1>
+<div class="tools" hidden id="tools"><input type="search" id="q" placeholder="Search questions" aria-label="Search questions"></div>
+<p class="count" id="count" role="status"></p>
+<section class="group" style="padding:0"><h2>Getting started</h2>
+<details><summary>Is Flow free?</summary><p>Yes, all of it. You only need your own Minecraft: Java Edition account.</p></details>
+<details><summary>What do I need?</summary><p>A PC with Windows 10 or 11 (64-bit). Java and Minecraft are downloaded for you.</p></details>
+<details><summary>Which Minecraft versions work?</summary><p>Flow's own features are made for Minecraft 26.3. In the launcher you can also make profiles for other versions that Fabric supports, without Flow's features in the game.</p></details>
+<details><summary>Why does Windows warn me?</summary><p>Because Flow is new and isn't signed yet. If you trust it, press More info, then Run anyway. Only download it from this website.</p></details>
+<details><summary>How do I update it?</summary><p>Flow does it by itself: it fetches new versions while it is open and installs them the next time you start it. If yours is older than version 1.2, download the newest Setup here once and run it. Your profiles and settings stay.</p></details>
+<details><summary>How do I remove it?</summary><p>Uninstall Flow Client in Windows Settings, under Apps. Your profiles stay in the .flowclient folder in your user folder until you delete it.</p></details>
+</section>
+<section class="group" style="padding:0"><h2>Account</h2>
+<details><summary>Does Flow see my password?</summary><p>No. You sign in on Microsoft's own page, in your own browser. Flow checks that you own Minecraft and doesn't get around that.</p></details>
+<details><summary>Can I use more than one account?</summary><p>Yes. Add them in the launcher or in the game, from the Accounts button on the title screen, and swap whenever you like.</p></details>
+<details><summary>It says my account doesn't own Minecraft</summary><p>You are probably signed in to Microsoft with another account. Sign in again and pick the one that owns Minecraft: Java Edition. If you play through Game Pass, start the game once in the official launcher first.</p></details>
+</section>
+<section class="group" style="padding:0"><h2>Playing</h2>
+<details><summary>Can I bring my mods from another client?</summary><p>Yes. Open Import in the launcher. Flow copies what you pick and leaves the other client as it was.</p></details>
+<details><summary>Can I play on any server?</summary><p>Flow works on normal servers. Some servers don't allow freelook or fullbright, so check their rules. Both can be switched off under Vision in the Flow menu.</p></details>
+<details><summary>How do I open the Flow menu?</summary><p>Press Right Shift in the game. The phone is on J, cosmetics on K, emotes on R and zoom on C. You can change all keys under Options, Controls.</p></details>
+<details><summary>How do I get more FPS?</summary><p>Leave the speed mods on, then open Boost in the Flow menu. Pick the FPS you want and Flow tests which settings get you there.</p></details>
+<details><summary>The game crashed. What now?</summary><p>Open the profile and turn off the mods you added last, then try again. The launcher tells you where the details of the crash are.</p></details>
+</section>
+<section class="group" style="padding:0"><h2>Friends and calls</h2>
+<details><summary>Can I call and message my friends?</summary><p>Yes. Open the phone in the game and add a friend who also plays with Flow, by their Minecraft name. Then you can message, call, make a party and see each other's cosmetics, even on different servers. It's free and needs no extra account.</p></details>
+<details><summary>Are calls and messages private?</summary><p>Yes. They are encrypted, and only the friends they're for can open them. Messages travel over free public relays that can't read them. Calls go straight from your PC to your friend's, so your friend's PC can see your internet address, like in other direct calls. Only call people you trust.</p></details>
+<details><summary>Why won't a call connect?</summary><p>Some internet connections, often at schools or on mobile data, block direct calls. Flow tells you when that happens. Messages and parties still work.</p></details>
+</section>
+<section class="group" style="padding:0"><h2>Still stuck?</h2><p class="soft">Write down what happened and what you see on <a href="https://github.com/irongamigforyou-sudo/Flow-Client/issues">GitHub</a>. Don't post passwords or sign-in codes there.</p></section>
+</main>
+<footer><div class="wide"><div class="links"><a href="features.html">Features</a><a href="store.html">Store</a><a href="news.html">What's new</a><a href="help.html">Help</a><a href="https://github.com/irongamigforyou-sudo/Flow-Client">GitHub</a><a href="https://github.com/irongamigforyou-sudo/Flow-Client/issues">Report a problem</a></div>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</div></footer>
+<script>
+const q=document.getElementById('q'),count=document.getElementById('count');document.getElementById('tools').hidden=false;
+q.oninput=()=>{let n=0;const text=q.value.trim().toLowerCase(),words=text.split(/\s+/);
+for(const s of document.querySelectorAll('.group')){const all=[...s.querySelectorAll('details')];if(!all.length)continue;let here=0;for(const d of all){const ok=words.every(w=>d.textContent.toLowerCase().includes(w));d.hidden=!ok;here+=ok}s.hidden=!here;n+=here}
+count.textContent=!text?'':n?n+(n===1?' answer':' answers'):'Nothing found. Try another word.'};
+</script>
+</body>
+</html>

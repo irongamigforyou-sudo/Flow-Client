@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Store - Flow Client</title>
+<meta name="viewport" content="width=device-width">
+<meta name="description" content="All capes, wings, hats, suits, auras and pets in Flow Client, with their prices in coins.">
+<meta property="og:title" content="Store - Flow Client">
+<meta property="og:description" content="All capes, wings, hats, suits, auras and pets in Flow Client, with their prices in coins.">
+<meta property="og:image" content="https://irongamigforyou-sudo.github.io/Flow-Client/img/home.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2f7bff">
+<link rel="icon" href="img/flow.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="light"><nav class="wide" aria-label="Pages">
+      <a class="name" href="./"><img src="img/flow.png" width="38" height="38" alt="">Flow Client</a>
+      <a href="features.html">Features</a>
+      <a href="store.html" aria-current=page>Store</a>
+      <a href="news.html">What's new</a>
+      <a href="help.html">Help</a>
+      <a class="get" href="https://github.com/irongamigforyou-sudo/Flow-Client/releases/latest/download/Flow-Client-Setup.exe">Download</a>
+      <details><summary>Menu</summary><div><a href="features.html">Features</a><a href="store.html">Store</a><a href="news.html">What's new</a><a href="help.html">Help</a></div></details>
+    </nav></header>
+<main class="wide page">
+<h1>Store</h1>
+<p class="lead">Dress up your player with 113 cosmetics. You start with 500 coins and earn more by playing. Try them on and get them in Flow, under Store, or press K in the game.</p>
+<div class="tools" hidden id="tools"><input type="search" id="q" placeholder="Search cosmetics" aria-label="Search cosmetics"><select id="sort" aria-label="Sort"><option value="">Our order</option><option value="up">Cheapest first</option><option value="down">Most expensive first</option><option value="name">By name</option></select></div>
+<div class="tools" hidden style="margin-top:0"><button aria-pressed="true" data-t="">All</button><button aria-pressed="false" data-t="Capes">Capes</button><button aria-pressed="false" data-t="Hats">Hats</button><button aria-pressed="false" data-t="Face">Face</button><button aria-pressed="false" data-t="Wings">Wings</button><button aria-pressed="false" data-t="Back">Back</button><button aria-pressed="false" data-t="Auras">Auras</button><button aria-pressed="false" data-t="Pets">Pets</button><button aria-pressed="false" data-t="Suits">Suits</button></div>
+<p class="count" id="count" role="status">113 cosmetics</p>
+<ul class="items" id="items">
+<li data-t="Capes" data-p="150"><div class="pic" style="background-position:-0px -0px"></div><h3>Flow</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Capes" data-p="400"><div class="pic" style="background-position:-128px -0px"></div><h3>Sunset</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Capes" data-p="400"><div class="pic" style="background-position:-256px -0px"></div><h3>Midnight</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Capes" data-p="400"><div class="pic" style="background-position:-384px -0px"></div><h3>Blossom</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Capes" data-p="400"><div class="pic" style="background-position:-512px -0px"></div><h3>Ember</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Capes" data-p="400"><div class="pic" style="background-position:-640px -0px"></div><h3>Frost</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Capes" data-p="150"><div class="pic" style="background-position:-768px -0px"></div><h3>Checkered</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Capes" data-p="150"><div class="pic" style="background-position:-896px -0px"></div><h3>Racer</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Capes" data-p="400"><div class="pic" style="background-position:-1024px -0px"></div><h3>Emerald</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Capes" data-p="400"><div class="pic" style="background-position:-1152px -0px"></div><h3>Storm</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Capes" data-p="150"><div class="pic" style="background-position:-1280px -0px"></div><h3>Heart</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Capes" data-p="900"><div class="pic" style="background-position:-1408px -0px"></div><h3>Royal</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Capes" data-p="2000"><div class="pic" style="background-position:-0px -128px"></div><h3>Galaxy</h3><p class="Legendary">Legendary</p><p>2,000 coins</p></li>
+<li data-t="Capes" data-p="900"><div class="pic" style="background-position:-128px -128px"></div><h3>Lava</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Capes" data-p="2000"><div class="pic" style="background-position:-256px -128px"></div><h3>Aurora</h3><p class="Legendary">Legendary</p><p>2,000 coins</p></li>
+<li data-t="Capes" data-p="2000"><div class="pic" style="background-position:-384px -128px"></div><h3>Prism</h3><p class="Legendary">Legendary</p><p>2,000 coins</p></li>
+<li data-t="Hats" data-p="2000"><div class="pic" style="background-position:-512px -128px"></div><h3>Crown</h3><p class="Legendary">Legendary</p><p>2,000 coins</p></li>
+<li data-t="Hats" data-p="900"><div class="pic" style="background-position:-640px -128px"></div><h3>Halo</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Hats" data-p="400"><div class="pic" style="background-position:-768px -128px"></div><h3>Top hat</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Hats" data-p="150"><div class="pic" style="background-position:-896px -128px"></div><h3>Party hat</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Hats" data-p="400"><div class="pic" style="background-position:-1024px -128px"></div><h3>Witch hat</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Hats" data-p="400"><div class="pic" style="background-position:-1152px -128px"></div><h3>Cat ears</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Hats" data-p="400"><div class="pic" style="background-position:-1280px -128px"></div><h3>Bunny ears</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Hats" data-p="400"><div class="pic" style="background-position:-1408px -128px"></div><h3>Headphones</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Hats" data-p="150"><div class="pic" style="background-position:-0px -256px"></div><h3>Beanie</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Hats" data-p="400"><div class="pic" style="background-position:-128px -256px"></div><h3>Cowboy hat</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Hats" data-p="400"><div class="pic" style="background-position:-256px -256px"></div><h3>Mushroom cap</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Hats" data-p="900"><div class="pic" style="background-position:-384px -256px"></div><h3>Propeller cap</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Hats" data-p="900"><div class="pic" style="background-position:-512px -256px"></div><h3>Horns</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Hats" data-p="150"><div class="pic" style="background-position:-640px -256px"></div><h3>Straw hat</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Face" data-p="150"><div class="pic" style="background-position:-768px -256px"></div><h3>Sunglasses</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Face" data-p="900"><div class="pic" style="background-position:-896px -256px"></div><h3>Pixel shades</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Face" data-p="400"><div class="pic" style="background-position:-1024px -256px"></div><h3>Monocle</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Face" data-p="150"><div class="pic" style="background-position:-1152px -256px"></div><h3>Round glasses</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Face" data-p="150"><div class="pic" style="background-position:-1280px -256px"></div><h3>Bandana</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Face" data-p="150"><div class="pic" style="background-position:-1408px -256px"></div><h3>Mustache</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Wings" data-p="900"><div class="pic" style="background-position:-0px -384px"></div><h3>Angel wings</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Wings" data-p="2000"><div class="pic" style="background-position:-128px -384px"></div><h3>Dragon wings</h3><p class="Legendary">Legendary</p><p>2,000 coins</p></li>
+<li data-t="Wings" data-p="2000"><div class="pic" style="background-position:-256px -384px"></div><h3>Void wings</h3><p class="Legendary">Legendary</p><p>2,000 coins</p></li>
+<li data-t="Wings" data-p="900"><div class="pic" style="background-position:-384px -384px"></div><h3>Butterfly wings</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Wings" data-p="2000"><div class="pic" style="background-position:-512px -384px"></div><h3>Phoenix wings</h3><p class="Legendary">Legendary</p><p>2,000 coins</p><p>Inferno set</p></li>
+<li data-t="Wings" data-p="900"><div class="pic" style="background-position:-640px -384px"></div><h3>Crystal wings</h3><p class="Epic">Epic</p><p>900 coins</p><p>Frostborn set</p></li>
+<li data-t="Back" data-p="150"><div class="pic" style="background-position:-768px -384px"></div><h3>Backpack</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Back" data-p="400"><div class="pic" style="background-position:-896px -384px"></div><h3>Hero sword</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Back" data-p="900"><div class="pic" style="background-position:-1024px -384px"></div><h3>Twin katanas</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Back" data-p="2000"><div class="pic" style="background-position:-1152px -384px"></div><h3>Jetpack</h3><p class="Legendary">Legendary</p><p>2,000 coins</p></li>
+<li data-t="Back" data-p="400"><div class="pic" style="background-position:-1280px -384px"></div><h3>Guitar</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Back" data-p="400"><div class="pic" style="background-position:-1408px -384px"></div><h3>Turtle shell</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Auras" data-p="400"><div class="pic" style="background-position:-0px -512px"></div><h3>Hearts</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Auras" data-p="400"><div class="pic" style="background-position:-128px -512px"></div><h3>Flame ring</h3><p class="Rare">Rare</p><p>400 coins</p><p>Inferno set</p></li>
+<li data-t="Auras" data-p="900"><div class="pic" style="background-position:-256px -512px"></div><h3>Soul spiral</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Auras" data-p="400"><div class="pic" style="background-position:-384px -512px"></div><h3>Snowfall</h3><p class="Rare">Rare</p><p>400 coins</p><p>Frostborn set</p></li>
+<li data-t="Auras" data-p="400"><div class="pic" style="background-position:-512px -512px"></div><h3>Music</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Auras" data-p="900"><div class="pic" style="background-position:-640px -512px"></div><h3>Starlight</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Auras" data-p="150"><div class="pic" style="background-position:-768px -512px"></div><h3>Cherry petals</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Auras" data-p="150"><div class="pic" style="background-position:-896px -512px"></div><h3>Fireflies</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Auras" data-p="400"><div class="pic" style="background-position:-1024px -512px"></div><h3>Static</h3><p class="Rare">Rare</p><p>400 coins</p><p>Volt set</p></li>
+<li data-t="Auras" data-p="900"><div class="pic" style="background-position:-1152px -512px"></div><h3>Rift steps</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Auras" data-p="900"><div class="pic" style="background-position:-1280px -512px"></div><h3>Tide ring</h3><p class="Epic">Epic</p><p>900 coins</p><p>Tide set</p></li>
+<li data-t="Auras" data-p="900"><div class="pic" style="background-position:-1408px -512px"></div><h3>Rainbow ring</h3><p class="Epic">Epic</p><p>900 coins</p><p>Unicorn set</p></li>
+<li data-t="Pets" data-p="400"><div class="pic" style="background-position:-0px -640px"></div><h3>Ginger cat</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Pets" data-p="150"><div class="pic" style="background-position:-128px -640px"></div><h3>Puppy</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Pets" data-p="400"><div class="pic" style="background-position:-256px -640px"></div><h3>Fox</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Pets" data-p="900"><div class="pic" style="background-position:-384px -640px"></div><h3>Panda</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Pets" data-p="400"><div class="pic" style="background-position:-512px -640px"></div><h3>Penguin</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Pets" data-p="150"><div class="pic" style="background-position:-640px -640px"></div><h3>Duck</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Pets" data-p="150"><div class="pic" style="background-position:-768px -640px"></div><h3>Slime</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Pets" data-p="400"><div class="pic" style="background-position:-896px -640px"></div><h3>Bumblebee</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Pets" data-p="900"><div class="pic" style="background-position:-1024px -640px"></div><h3>Hover bot</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Pets" data-p="2000"><div class="pic" style="background-position:-1152px -640px"></div><h3>Baby dragon</h3><p class="Legendary">Legendary</p><p>2,000 coins</p></li>
+<li data-t="Suits" data-p="2000"><div class="pic" style="background-position:-1280px -640px"></div><h3>Tide suit</h3><p class="Legendary">Legendary</p><p>2,000 coins</p><p>Tide set</p></li>
+<li data-t="Hats" data-p="900"><div class="pic" style="background-position:-1408px -640px"></div><h3>Tide crest</h3><p class="Epic">Epic</p><p>900 coins</p><p>Tide set</p></li>
+<li data-t="Face" data-p="900"><div class="pic" style="background-position:-0px -768px"></div><h3>Tide mask</h3><p class="Epic">Epic</p><p>900 coins</p><p>Tide set</p></li>
+<li data-t="Wings" data-p="2000"><div class="pic" style="background-position:-128px -768px"></div><h3>Tide wings</h3><p class="Legendary">Legendary</p><p>2,000 coins</p><p>Tide set</p></li>
+<li data-t="Suits" data-p="2000"><div class="pic" style="background-position:-256px -768px"></div><h3>Inferno suit</h3><p class="Legendary">Legendary</p><p>2,000 coins</p><p>Inferno set</p></li>
+<li data-t="Hats" data-p="900"><div class="pic" style="background-position:-384px -768px"></div><h3>Flame hair</h3><p class="Epic">Epic</p><p>900 coins</p><p>Inferno set</p></li>
+<li data-t="Face" data-p="900"><div class="pic" style="background-position:-512px -768px"></div><h3>Inferno mask</h3><p class="Epic">Epic</p><p>900 coins</p><p>Inferno set</p></li>
+<li data-t="Suits" data-p="2000"><div class="pic" style="background-position:-640px -768px"></div><h3>Volt suit</h3><p class="Legendary">Legendary</p><p>2,000 coins</p><p>Volt set</p></li>
+<li data-t="Hats" data-p="900"><div class="pic" style="background-position:-768px -768px"></div><h3>Volt horns</h3><p class="Epic">Epic</p><p>900 coins</p><p>Volt set</p></li>
+<li data-t="Face" data-p="900"><div class="pic" style="background-position:-896px -768px"></div><h3>Volt mask</h3><p class="Epic">Epic</p><p>900 coins</p><p>Volt set</p></li>
+<li data-t="Wings" data-p="2000"><div class="pic" style="background-position:-1024px -768px"></div><h3>Volt wings</h3><p class="Legendary">Legendary</p><p>2,000 coins</p><p>Volt set</p></li>
+<li data-t="Suits" data-p="2000"><div class="pic" style="background-position:-1152px -768px"></div><h3>Unicorn suit</h3><p class="Legendary">Legendary</p><p>2,000 coins</p><p>Unicorn set</p></li>
+<li data-t="Hats" data-p="900"><div class="pic" style="background-position:-1280px -768px"></div><h3>Unicorn horn</h3><p class="Epic">Epic</p><p>900 coins</p><p>Unicorn set</p></li>
+<li data-t="Wings" data-p="2000"><div class="pic" style="background-position:-1408px -768px"></div><h3>Unicorn wings</h3><p class="Legendary">Legendary</p><p>2,000 coins</p><p>Unicorn set</p></li>
+<li data-t="Suits" data-p="2000"><div class="pic" style="background-position:-0px -896px"></div><h3>Frostborn suit</h3><p class="Legendary">Legendary</p><p>2,000 coins</p><p>Frostborn set</p></li>
+<li data-t="Hats" data-p="900"><div class="pic" style="background-position:-128px -896px"></div><h3>Ice crown</h3><p class="Epic">Epic</p><p>900 coins</p><p>Frostborn set</p></li>
+<li data-t="Pets" data-p="900"><div class="pic" style="background-position:-256px -896px"></div><h3>Capybara</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Pets" data-p="150"><div class="pic" style="background-position:-384px -896px"></div><h3>Potato</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Hats" data-p="400"><div class="pic" style="background-position:-512px -896px"></div><h3>Rubber duck</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Hats" data-p="400"><div class="pic" style="background-position:-640px -896px"></div><h3>Fried egg</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Hats" data-p="150"><div class="pic" style="background-position:-768px -896px"></div><h3>Traffic cone</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Hats" data-p="900"><div class="pic" style="background-position:-896px -896px"></div><h3>Sleepy fat cat</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Face" data-p="150"><div class="pic" style="background-position:-1024px -896px"></div><h3>Googly eyes</h3><p class="Common">Common</p><p>150 coins</p></li>
+<li data-t="Suits" data-p="900"><div class="pic" style="background-position:-1152px -896px"></div><h3>Banana suit</h3><p class="Epic">Epic</p><p>900 coins</p></li>
+<li data-t="Back" data-p="400"><div class="pic" style="background-position:-1280px -896px"></div><h3>Pizza slice</h3><p class="Rare">Rare</p><p>400 coins</p></li>
+<li data-t="Hats" data-p="400"><div class="pic" style="background-position:-1408px -896px"></div><h3>Santa hat</h3><p class="Rare">Rare</p><p>400 coins</p><p>Only around Christmas</p></li>
+<li data-t="Hats" data-p="400"><div class="pic" style="background-position:-0px -1024px"></div><h3>Reindeer antlers</h3><p class="Rare">Rare</p><p>400 coins</p><p>Only around Christmas</p></li>
+<li data-t="Back" data-p="400"><div class="pic" style="background-position:-128px -1024px"></div><h3>Candy cane</h3><p class="Rare">Rare</p><p>400 coins</p><p>Only around Christmas</p></li>
+<li data-t="Capes" data-p="150"><div class="pic" style="background-position:-256px -1024px"></div><h3>Present</h3><p class="Common">Common</p><p>150 coins</p><p>Only around Christmas</p></li>
+<li data-t="Pets" data-p="900"><div class="pic" style="background-position:-384px -1024px"></div><h3>Little snowman</h3><p class="Epic">Epic</p><p>900 coins</p><p>Only around Christmas</p></li>
+<li data-t="Capes" data-p="900"><div class="pic" style="background-position:-512px -1024px"></div><h3>Fireworks</h3><p class="Epic">Epic</p><p>900 coins</p><p>Only around New Year</p></li>
+<li data-t="Hats" data-p="900"><div class="pic" style="background-position:-640px -1024px"></div><h3>Midnight top hat</h3><p class="Epic">Epic</p><p>900 coins</p><p>Only around New Year</p></li>
+<li data-t="Wings" data-p="900"><div class="pic" style="background-position:-768px -1024px"></div><h3>Cupid wings</h3><p class="Epic">Epic</p><p>900 coins</p><p>Only around Valentine's Day</p></li>
+<li data-t="Hats" data-p="400"><div class="pic" style="background-position:-896px -1024px"></div><h3>Heart crown</h3><p class="Rare">Rare</p><p>400 coins</p><p>Only around Valentine's Day</p></li>
+<li data-t="Capes" data-p="150"><div class="pic" style="background-position:-1024px -1024px"></div><h3>Painted egg</h3><p class="Common">Common</p><p>150 coins</p><p>Only around Easter</p></li>
+<li data-t="Back" data-p="400"><div class="pic" style="background-position:-1152px -1024px"></div><h3>Egg basket</h3><p class="Rare">Rare</p><p>400 coins</p><p>Only around Easter</p></li>
+<li data-t="Pets" data-p="400"><div class="pic" style="background-position:-1280px -1024px"></div><h3>Hatching chick</h3><p class="Rare">Rare</p><p>400 coins</p><p>Only around Easter</p></li>
+<li data-t="Face" data-p="150"><div class="pic" style="background-position:-1408px -1024px"></div><h3>Snorkel</h3><p class="Common">Common</p><p>150 coins</p><p>Only in summer</p></li>
+<li data-t="Back" data-p="400"><div class="pic" style="background-position:-0px -1152px"></div><h3>Surfboard</h3><p class="Rare">Rare</p><p>400 coins</p><p>Only in summer</p></li>
+<li data-t="Capes" data-p="400"><div class="pic" style="background-position:-128px -1152px"></div><h3>Beach day</h3><p class="Rare">Rare</p><p>400 coins</p><p>Only in summer</p></li>
+<li data-t="Hats" data-p="400"><div class="pic" style="background-position:-256px -1152px"></div><h3>Pumpkin hat</h3><p class="Rare">Rare</p><p>400 coins</p><p>Only around Halloween</p></li>
+<li data-t="Wings" data-p="400"><div class="pic" style="background-position:-384px -1152px"></div><h3>Bat wings</h3><p class="Rare">Rare</p><p>400 coins</p><p>Only around Halloween</p></li>
+<li data-t="Pets" data-p="900"><div class="pic" style="background-position:-512px -1152px"></div><h3>Ghost</h3><p class="Epic">Epic</p><p>900 coins</p><p>Only around Halloween</p></li>
+</ul>
+<p class="lead">Three of them cost less every day. Flow shows you which.</p>
+</main>
+<footer><div class="wide"><div class="links"><a href="features.html">Features</a><a href="store.html">Store</a><a href="news.html">What's new</a><a href="help.html">Help</a><a href="https://github.com/irongamigforyou-sudo/Flow-Client">GitHub</a><a href="https://github.com/irongamigforyou-sudo/Flow-Client/issues">Report a problem</a></div>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</div></footer>
+<script>
+const q=document.getElementById('q'),sort=document.getElementById('sort'),list=document.getElementById('items'),all=[...list.children],buttons=[...document.querySelectorAll('.tools button')];let type='';
+document.querySelectorAll('.tools').forEach(t=>t.hidden=false);
+function show(){let n=0;const words=q.value.toLowerCase().split(/\s+/);
+for(const li of all){const ok=(!type||li.dataset.t===type)&&words.every(w=>(li.textContent+' '+li.dataset.t).toLowerCase().includes(w));li.hidden=!ok;n+=ok}
+document.getElementById('count').textContent=n?n+(n===1?' cosmetic':' cosmetics'):'Nothing found. Try another word.'}
+q.oninput=show;
+sort.onchange=()=>{const name=li=>li.querySelector('h3').textContent,by={up:(a,b)=>a.dataset.p-b.dataset.p,down:(a,b)=>b.dataset.p-a.dataset.p,name:(a,b)=>name(a).localeCompare(name(b))}[sort.value];list.append(...(by?[...all].sort(by):all))};
+for(const b of buttons)b.onclick=()=>{type=b.dataset.t;for(const o of buttons)o.setAttribute('aria-pressed',o===b);show()};
+</script>
+</body>
+</html>
