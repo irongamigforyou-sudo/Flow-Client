@@ -36,6 +36,12 @@ try {
   process.exit(1);
 }
 
+// Keys that became known to somebody else (Grants.java has the same list). These are the public halves.
+if (["79354a0ffe41c8b6a48de8753e565ab343503e8d60fc6327abb8b94d5168d2b6"].includes(me)) {
+  console.error("FLOW_SALES_KEY is blocked because it was shown to somebody. Make a new one on the Admin page in the game.");
+  process.exit(1);
+}
+
 async function tebex(method, path, body) {
   const r = await fetch(API + path, {method, headers: {'X-Tebex-Secret': secret, 'Content-Type': 'application/json'}, body: body && JSON.stringify(body), signal: AbortSignal.timeout(20000)});
   if (!r.ok) throw new Error('Tebex answered ' + r.status);
