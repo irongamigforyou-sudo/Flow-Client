@@ -2,76 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Admin - Flow Client</title>
-<meta name="viewport" content="width=device-width">
+<title>Flow Client</title>
 <meta name="robots" content="noindex">
-<meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://playerdb.co wss://nos.lol wss://relay.primal.net wss://offchain.pub wss://relay.snort.social wss://purplerelay.com wss://nostr.mom wss://relay.nostr.net; base-uri 'none'; form-action 'none'">
-<link rel="icon" href="img/flow.png">
-<link rel="stylesheet" href="style.css">
+<script>
+// The admin website is gone. This takes its key out of the browser that had one and goes to the front page.
+localStorage.removeItem('flow-admin');
+location.replace('./');
+</script>
 </head>
-<body>
-<header class="light"><nav class="wide" aria-label="Pages">
-      <a class="name" href="./"><img src="img/flow.png" width="38" height="38" alt="">Flow Client</a>
-      <span id="who" class="soft"></span>
-      <button id="out" class="plain" hidden>Lock this browser</button>
-    </nav></header>
-<main class="wide page admin">
-<h1>Admin</h1>
-
-<section id="locked" hidden>
-  <p class="lead">This page only works for the owner of Flow, and your game is the key to it.</p>
-  <ol class="how">
-    <li>Start Minecraft with Flow, on the owner's account.</li>
-    <li>Open Flow's menu and go to Admin.</li>
-    <li>Click "Open the admin website". This page opens again, unlocked.</li>
-  </ol>
-</section>
-
-<section id="again" hidden>
-  <p class="lead">This browser is already unlocked. Unlock it again only if you just clicked "Open the admin website" in your own game.</p>
-  <div class="tools"><button id="yes">Unlock again</button><button id="no">Keep it as it is</button></div>
-</section>
-<section id="waiting" hidden>
-  <p class="lead" id="wait" role="status">Asking your game to unlock this page...</p>
-</section>
-
-<section id="open" hidden>
-  <p class="lead">Find a player, then give them coins, cosmetics or admin. They get it the next time they play, or right away if they're playing now.</p>
-  <form class="tools" id="find"><input type="search" id="name" placeholder="Minecraft name" aria-label="Minecraft name" maxlength="16" autocomplete="off" spellcheck="false"><button class="blue">Find</button></form>
-  <p class="count" id="note" role="status"></p>
-  <div class="tools" id="recent" hidden></div>
-
-  <section id="player" hidden>
-    <div class="bar"><h2 id="called"></h2><span id="state" class="soft" role="status"></span></div>
-    <div class="box">
-      <h3>Admin</h3>
-      <p class="soft">An admin gets the Admin page in the game and can give coins and cosmetics. Only you can choose admins or use this website.</p>
-      <div class="tools"><button id="make" class="blue">Make admin</button><button id="unmake">Take admin away</button></div>
-    </div>
-    <div class="box">
-      <h3>Coins</h3>
-      <div class="tools"><input id="amount" type="number" min="1" max="1000000" step="1" value="500" aria-label="Coins"><button id="give" class="blue">Give coins</button><button id="take">Take coins</button></div>
-    </div>
-    <div class="box">
-      <h3>Cosmetics</h3>
-      <div class="tools"><button id="mode-give" aria-pressed="true">Give</button><button id="mode-take" aria-pressed="false">Take away</button><button id="all">Give everything</button><input type="search" id="q" placeholder="Search cosmetics" aria-label="Search cosmetics"></div>
-      <ul class="items" id="items"></ul>
-    </div>
-    <div class="box">
-      <h3>What you did from this browser</h3>
-      <ul id="log" class="log"></ul>
-    </div>
-  </section>
-
-  <details class="box"><summary>Selling coins</summary>
-    <p>The job on GitHub that hands out bought coins needs a key. It can only give coins. Copy it, paste it into the secret called FLOW_SALES_KEY, and show it to nobody.</p>
-    <div class="tools"><button id="sales">Copy the sales key</button></div>
-  </details>
-</section>
-<noscript><p class="lead">This page needs JavaScript.</p></noscript>
-</main>
-<p id="toast" role="status" hidden></p>
-<script type="module" src="admin.js"></script>
-</body>
+<body><p><a href="./">Go to Flow Client</a></p></body>
 </html>
