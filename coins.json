@@ -1,10 +1,12 @@
 {
   "open": false,
   "store": "",
+  "selling": false,
+  "token": "15pih-e65441f357801e38d244275567fce62425f79db3",
   "packs": [
-    {"coins": 1000, "price": "$6.99"},
-    {"coins": 2800, "price": "$16.99"},
-    {"coins": 5000, "price": "$26.99"},
-    {"coins": 10000, "price": "$39.99"}
+    {"coins": 1000, "price": "$6.99", "item": 7927582},
+    {"coins": 2800, "price": "$16.99", "item": 7927583},
+    {"coins": 5000, "price": "$26.99", "item": 7927584},
+    {"coins": 10000, "price": "$39.99", "item": 7927585}
   ]
 }
