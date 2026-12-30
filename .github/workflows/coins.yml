@@ -1,0 +1,29 @@
+name: Hand out bought coins
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: coins
+  cancel-in-progress: false
+jobs:
+  coins:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+      - run: node coins/collect.mjs
+        env:
+          TEBEX_SECRET: ${{ secrets.TEBEX_SECRET }}
+          FLOW_SALES_KEY: ${{ secrets.FLOW_SALES_KEY }}
+      # GitHub stops schedules in quiet repositories after 60 days. This keeps the schedule on.
+      - if: always()
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/coins.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
