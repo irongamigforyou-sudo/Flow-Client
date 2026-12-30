@@ -1,0 +1,10 @@
+{
+  "open": false,
+  "store": "",
+  "packs": [
+    {"coins": 1000, "price": "$6.99"},
+    {"coins": 2800, "price": "$16.99"},
+    {"coins": 5000, "price": "$26.99"},
+    {"coins": 13500, "price": "$64.99"}
+  ]
+}
